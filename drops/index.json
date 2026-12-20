@@ -1,0 +1,19 @@
+{
+  "updated": "2026-12-20T19:01:47.373Z",
+  "drops": [
+    {
+      "date": "2026-12-20",
+      "title": "Rumble the Little Dinosaur",
+      "status": "ready",
+      "thumb": "drops/2026-12-20/thumb.webp",
+      "path": "drops/2026-12-20/drop.json"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Qamar the Moon Cat",
+      "status": "ready",
+      "thumb": "drops/2026-12-19/thumb.webp",
+      "path": "drops/2026-12-19/drop.json"
+    }
+  ]
+}

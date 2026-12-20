@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-19",
+  "title": "Qamar the Moon Cat",
+  "status": "ready",
+  "author": "Ali Rabee",
+  "note": "الكتاب ده هو اللي اترفع النهاردة على أمازون. الملفات دي هي نفسها اللي اترفعت.",
+  "files": [
+    {
+      "key": "interior",
+      "name": "Qamar-the-Moon-Cat-interior.pdf",
+      "label": "الملف الداخلي (ورقي 8.5×11، 80 صفحة)",
+      "bytes": 20519293,
+      "drive_url": "https://drive.google.com/file/d/1nDpn3eNKZbfJLsLmcXte0W-wSUmFT1tx/view"
+    },
+    {
+      "key": "cover",
+      "name": "Qamar-the-Moon-Cat-cover.pdf",
+      "label": "غلاف الورقي الكامل (ظهر + كعب + وجه)",
+      "bytes": 1569941,
+      "drive_url": "https://drive.google.com/file/d/1g2a09P3sYjtXYZS7bhM0rlxxs8ZHWKkG/view"
+    },
+    {
+      "key": "epub",
+      "name": "Qamar-the-Moon-Cat.epub",
+      "label": "نسخة الكيندل EPUB",
+      "bytes": 1244506,
+      "drive_url": "https://drive.google.com/file/d/1wrrbiFRbeTacsQWbu0rNvfhC6PQi6TzJ/view"
+    },
+    {
+      "key": "kindle-cover",
+      "name": "Qamar-the-Moon-Cat-kindle-cover.jpg",
+      "label": "غلاف الكيندل (1600×2560)",
+      "bytes": 431281,
+      "drive_url": "https://drive.google.com/file/d/1cKWidIzvVbB2b-RVLvY8LMoiDkGZmS8h/view"
+    }
+  ],
+  "editions": [
+    {
+      "id": "paperback",
+      "label": "النسخة الورقية (Paperback)",
+      "hint": "انسخ كل خانة لوحدها والصقها في KDP.",
+      "fields": [
+        {
+          "key": "title",
+          "label": "العنوان",
+          "value": "Qamar the Moon Cat"
+        },
+        {
+          "key": "subtitle",
+          "label": "العنوان الفرعي",
+          "value": "A Story and Coloring Book for Kids Ages 4-7"
+        },
+        {
+          "key": "description",
+          "label": "الوصف",
+          "value": "Qamar is a small white cat with a little crescent moon on her head, and she loves the real moon more than anything. One night she follows it up a tall palm tree, down to the pond, and all the way home, and learns a gentle lesson about the moon — and about herself.\n\nThis is a story and a coloring book in one. The first ten pages tell the story, each with one big, thick-lined picture to color and one short line of text, so a child can color while you read. After the story there are sixty-two more coloring pages, with Qamar in all sorts of small adventures — with a butterfly, a snail, a snowman, a kite, a hot air balloon and many more — plus two draw-your-own activity pages.\n\nInside this book:\n• One complete short story in simple, read-aloud words\n• 10 story pages, each with a large picture to color\n• 62 bonus coloring pages, every one different\n• Thick, clear lines that suit crayons, colored pencils and markers\n• One picture per page, so finished pages can be torn out and put on the wall\n• A \"This book belongs to\" page for your child's name\n\n80 pages. Made for children aged 4 to 7, and for parents who want a quiet, screen-free half hour."
+        },
+        {
+          "key": "cat1",
+          "label": "تصنيف ١",
+          "value": "Children's Books › Activities, Crafts & Games › Coloring Books"
+        },
+        {
+          "key": "cat2",
+          "label": "تصنيف ٢",
+          "value": "Children's Books › Animals › Cats"
+        },
+        {
+          "key": "cat3",
+          "label": "تصنيف ٣",
+          "value": "Children's Books › Literature & Fiction › Short Stories"
+        },
+        {
+          "key": "kw1",
+          "label": "كلمة مفتاحية ١",
+          "value": "cat coloring book for kids"
+        },
+        {
+          "key": "kw2",
+          "label": "كلمة مفتاحية ٢",
+          "value": "coloring book for kids ages 4-8"
+        },
+        {
+          "key": "kw3",
+          "label": "كلمة مفتاحية ٣",
+          "value": "story and coloring book for kids"
+        },
+        {
+          "key": "kw4",
+          "label": "كلمة مفتاحية ٤",
+          "value": "kitten coloring book"
+        },
+        {
+          "key": "kw5",
+          "label": "كلمة مفتاحية ٥",
+          "value": "coloring book with story for toddlers"
+        },
+        {
+          "key": "kw6",
+          "label": "كلمة مفتاحية ٦",
+          "value": "kids coloring book animals"
+        },
+        {
+          "key": "kw7",
+          "label": "كلمة مفتاحية ٧",
+          "value": "bedtime coloring book for kids"
+        }
+      ]
+    },
+    {
+      "id": "ebook",
+      "label": "نسخة الكيندل (eBook)",
+      "hint": "نفس العنوان، بس الوصف والكلمات مختلفين. الغلاف هنا الوجه الأمامي بس.",
+      "fields": [
+        {
+          "key": "title",
+          "label": "العنوان",
+          "value": "Qamar the Moon Cat"
+        },
+        {
+          "key": "subtitle",
+          "label": "العنوان الفرعي",
+          "value": "A Story and Coloring Book for Kids Ages 4-7"
+        },
+        {
+          "key": "description",
+          "label": "الوصف",
+          "value": "Qamar is a small white cat with a little crescent moon on her head, and she loves the real moon more than anything. One night she follows it up a tall palm tree, down to the pond, and all the way home, and learns a gentle lesson about the moon — and about herself.\n\nA short read-aloud story in simple words, with a big picture on every page, plus two activity pages at the end. Perfect for bedtime, for first readers, and for a quiet, screen-free half hour with a child aged 4 to 7.\n\nThis Kindle edition contains the story and the two activities. The sixty-two coloring pages are in the paperback edition of the same book."
+        },
+        {
+          "key": "cat1",
+          "label": "تصنيف ١",
+          "value": "Children's eBooks › Animals › Cats"
+        },
+        {
+          "key": "cat2",
+          "label": "تصنيف ٢",
+          "value": "Children's eBooks › Literature & Fiction › Bedtime & Dreaming"
+        },
+        {
+          "key": "cat3",
+          "label": "تصنيف ٣",
+          "value": "Children's eBooks › Early Learning › Beginner Readers"
+        },
+        {
+          "key": "kw1",
+          "label": "كلمة مفتاحية ١",
+          "value": "cat bedtime story for kids"
+        },
+        {
+          "key": "kw2",
+          "label": "كلمة مفتاحية ٢",
+          "value": "picture book for kids ages 4-8"
+        },
+        {
+          "key": "kw3",
+          "label": "كلمة مفتاحية ٣",
+          "value": "moon book for toddlers"
+        },
+        {
+          "key": "kw4",
+          "label": "كلمة مفتاحية ٤",
+          "value": "kitten story book"
+        },
+        {
+          "key": "kw5",
+          "label": "كلمة مفتاحية ٥",
+          "value": "read aloud bedtime story"
+        },
+        {
+          "key": "kw6",
+          "label": "كلمة مفتاحية ٦",
+          "value": "story book for kids ages 4-7"
+        },
+        {
+          "key": "kw7",
+          "label": "كلمة مفتاحية ٧",
+          "value": "kindness book for children"
+        }
+      ]
+    }
+  ]
+}

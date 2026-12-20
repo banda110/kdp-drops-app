@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-20",
+  "title": "Rumble the Little Dinosaur",
+  "status": "ready",
+  "note": "28 صفحة · 8.5 x 11 in · ورقي 9.99$ · إيبوك 2.99$",
+  "files": [
+    {
+      "key": "interior",
+      "name": "rumble-the-little-dinosaur-interior.pdf",
+      "label": "الملف الداخلي (ورقي)",
+      "bytes": 6266831,
+      "drive_url": "https://drive.google.com/file/d/1luY_QkdzdiCPgBgdKDXWqeIDbbRslHhE/view"
+    },
+    {
+      "key": "cover",
+      "name": "rumble-the-little-dinosaur-cover.pdf",
+      "label": "غلاف الورقي الكامل (ظهر + كعب + وجه)",
+      "bytes": 2227765,
+      "drive_url": "https://drive.google.com/file/d/1zyrDTD3osaSHa5snv59luuj5syQftR_K/view"
+    },
+    {
+      "key": "epub",
+      "name": "rumble-the-little-dinosaur-ebook.epub",
+      "label": "نسخة الكيندل EPUB",
+      "bytes": 2708071,
+      "drive_url": "https://drive.google.com/file/d/1-rFIIsmutk4WBz_hIyaW3uaCUc1z9kDi/view"
+    },
+    {
+      "key": "ebook_cover",
+      "name": "rumble-the-little-dinosaur-ebook-cover.jpg",
+      "label": "غلاف الكيندل (الوجه الأمامي)",
+      "bytes": 805288,
+      "drive_url": "https://drive.google.com/file/d/19DgUwOfZskaeSSHa3rN0-3VLb5Xalx9Y/view"
+    }
+  ],
+  "editions": [
+    {
+      "id": "paperback",
+      "label": "النسخة الورقية (Paperback)",
+      "hint": "انسخ كل خانة لوحدها والصقها في KDP.",
+      "fields": [
+        {
+          "key": "title",
+          "label": "العنوان",
+          "value": "Rumble the Little Dinosaur"
+        },
+        {
+          "key": "subtitle",
+          "label": "العنوان الفرعي",
+          "value": "A Story and Coloring Book for Kids Ages 4-8"
+        },
+        {
+          "key": "description",
+          "label": "الوصف",
+          "value": "Rumble is a small dinosaur with a very big wish: a roar as loud as the mountain. Every morning he climbs his rock and tries, and every morning out comes a squeak. He copies the volcano, the river and the thunder, but nothing sounds right. Then one day a spotted egg rolls away toward the river, and Rumble discovers that the bravest roar is the one that sounds like you.\n\nThis read-aloud story and coloring book for kids ages 4 to 8 includes:\n- a gentle 10-page story about courage and finding your own voice\n- 12 big coloring pages with thick, easy lines, drawn for little hands\n- 2 activity pages (count the eggs and a simple maze) plus a draw-your-own page\n- large 8.5 x 11 inch pages with plenty of room to color\n\nPerfect for bedtime, quiet time, road trips, dinosaur fans, preschool and kindergarten classrooms, and any child who is learning that being brave does not mean being the loudest.\n\nMakes a happy gift for boys and girls ages 3, 4, 5, 6 and 7."
+        },
+        {
+          "key": "cat1",
+          "label": "تصنيف ١",
+          "value": "Children's Books > Animals > Dinosaurs"
+        },
+        {
+          "key": "cat2",
+          "label": "تصنيف ٢",
+          "value": "Children's Books > Activities, Crafts & Games > Coloring Books"
+        },
+        {
+          "key": "cat3",
+          "label": "تصنيف ٣",
+          "value": "Children's Books > Growing Up & Facts of Life > Emotions & Feelings"
+        },
+        {
+          "key": "kw1",
+          "label": "كلمة مفتاحية ١",
+          "value": "dinosaur coloring book for kids ages 4-8"
+        },
+        {
+          "key": "kw2",
+          "label": "كلمة مفتاحية ٢",
+          "value": "dinosaur books for kids 3-5"
+        },
+        {
+          "key": "kw3",
+          "label": "كلمة مفتاحية ٣",
+          "value": "dinosaur activity book for kids"
+        },
+        {
+          "key": "kw4",
+          "label": "كلمة مفتاحية ٤",
+          "value": "coloring books for kids ages 4-6"
+        },
+        {
+          "key": "kw5",
+          "label": "كلمة مفتاحية ٥",
+          "value": "books for 5 year old boys"
+        },
+        {
+          "key": "kw6",
+          "label": "كلمة مفتاحية ٦",
+          "value": "toddler dinosaur book"
+        },
+        {
+          "key": "kw7",
+          "label": "كلمة مفتاحية ٧",
+          "value": "screen free activity book for kids"
+        }
+      ],
+      "extra": [
+        {
+          "key": "author",
+          "label": "المؤلف",
+          "value": "Ali Rabee"
+        },
+        {
+          "key": "price_usd",
+          "label": "السعر",
+          "value": "9.99"
+        },
+        {
+          "key": "royalty",
+          "label": "النسبة",
+          "value": "60%"
+        },
+        {
+          "key": "print",
+          "label": "إعدادات الطباعة",
+          "value": "Black & white interior, white paper, 8.5 x 11 in trim, bleed, matte cover"
+        },
+        {
+          "key": "ai",
+          "label": "إفصاح الذكاء الاصطناعي",
+          "value": "Yes - AI-generated text and images"
+        },
+        {
+          "key": "isbn",
+          "label": "ISBN",
+          "value": "Get a free KDP ISBN"
+        },
+        {
+          "key": "lowcontent",
+          "label": "كتاب محتوى قليل",
+          "value": "Leave unticked (this is an activity book, not low-content)"
+        }
+      ]
+    },
+    {
+      "id": "ebook",
+      "label": "نسخة الكيندل (eBook)",
+      "hint": "انسخ كل خانة لوحدها والصقها في KDP.",
+      "fields": [
+        {
+          "key": "title",
+          "label": "العنوان",
+          "value": "Rumble the Little Dinosaur"
+        },
+        {
+          "key": "subtitle",
+          "label": "العنوان الفرعي",
+          "value": "A Story and Coloring Book for Kids Ages 4-8"
+        },
+        {
+          "key": "description",
+          "label": "الوصف",
+          "value": "Rumble is a small dinosaur with a very big wish: a roar as loud as the mountain. Every morning he tries, and every morning out comes a squeak. He copies the volcano, the river and the thunder, but nothing sounds right. Then a spotted egg rolls away toward the river, and Rumble discovers that the bravest roar is the one that sounds like you.\n\nA gentle, funny read-aloud story for ages 4 to 8, with friendly illustrations on every chapter and three pages of things to do at the end.\n\nPerfect for bedtime, quiet time, and any child who is learning that being brave does not mean being the loudest. Read it aloud in five minutes, or let a new reader try it alone."
+        },
+        {
+          "key": "cat1",
+          "label": "تصنيف ١",
+          "value": "Children's eBooks > Animals > Dinosaurs"
+        },
+        {
+          "key": "cat2",
+          "label": "تصنيف ٢",
+          "value": "Children's eBooks > Growing Up & Facts of Life > Emotions & Feelings"
+        },
+        {
+          "key": "cat3",
+          "label": "تصنيف ٣",
+          "value": "Children's eBooks > Literature & Fiction > Chapter Books & Readers"
+        },
+        {
+          "key": "kw1",
+          "label": "كلمة مفتاحية ١",
+          "value": "dinosaur book for kids ages 4-8"
+        },
+        {
+          "key": "kw2",
+          "label": "كلمة مفتاحية ٢",
+          "value": "dinosaur story book for kids 3-5"
+        },
+        {
+          "key": "kw3",
+          "label": "كلمة مفتاحية ٣",
+          "value": "books about being brave"
+        },
+        {
+          "key": "kw4",
+          "label": "كلمة مفتاحية ٤",
+          "value": "books about emotions for kids 4-8"
+        },
+        {
+          "key": "kw5",
+          "label": "كلمة مفتاحية ٥",
+          "value": "read aloud books"
+        },
+        {
+          "key": "kw6",
+          "label": "كلمة مفتاحية ٦",
+          "value": "books for 4 year old boys"
+        },
+        {
+          "key": "kw7",
+          "label": "كلمة مفتاحية ٧",
+          "value": "preschool books"
+        }
+      ],
+      "extra": [
+        {
+          "key": "author",
+          "label": "المؤلف",
+          "value": "Ali Rabee"
+        },
+        {
+          "key": "price_usd",
+          "label": "السعر",
+          "value": "2.99"
+        },
+        {
+          "key": "royalty",
+          "label": "النسبة",
+          "value": "70%"
+        },
+        {
+          "key": "ai",
+          "label": "إفصاح الذكاء الاصطناعي",
+          "value": "Yes - AI-generated text and images"
+        },
+        {
+          "key": "drm",
+          "label": "DRM",
+          "value": "No"
+        },
+        {
+          "key": "kdp_select",
+          "label": "KDP Select",
+          "value": "Leave unticked"
+        }
+      ]
+    }
+  ]
+}

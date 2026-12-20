@@ -1,0 +1,113 @@
+{
+  "brand": "Qamar Kids Books",
+  "book": "Qamar the Moon Cat - A Story and Coloring Book for Kids Ages 4-7",
+  "timezone": "America/New_York",
+  "accounts": {
+    "pinterest": {
+      "handle": "qamarkidsbooks",
+      "profile": "https://www.pinterest.com/qamarkidsbooks"
+    },
+    "instagram": {
+      "handle": "qamarkidsbooks",
+      "profile": "https://www.instagram.com/qamarkidsbooks/"
+    },
+    "tiktok": {
+      "handle": "qamarkidsbooks",
+      "profile": null
+    }
+  },
+  "posts": [
+    {
+      "platform": "pinterest",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/pin-01-free-printable.jpg",
+      "title": "Free Printable Coloring Page for Kids (Cat and Butterfly)",
+      "caption": "Print this free coloring page for your kids tonight - no sign-up, no email, no cost. Big bold lines made for little hands, ages 4-7. It is a page from Qamar the Moon Cat, a read-aloud story and coloring book. Save it for a rainy afternoon or a quiet restaurant moment.",
+      "hashtags": "#freeprintable #coloringpages #kidsactivities #preschoolactivities #screenfreeactivities #toddleractivities",
+      "id": "pinterest-2026-12-21-1"
+    },
+    {
+      "platform": "instagram",
+      "date": "2026-12-21",
+      "time": "20:30",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/ig-01-free-printable.jpg",
+      "caption": "Free coloring page, no strings attached. Print it tonight and hand it to your kid with a box of crayons. Big bold lines, ages 4-7, made for little hands.\n\nIt is a page from Qamar the Moon Cat - a short read-aloud story about a little cat who wants to touch the moon, plus 62 coloring pages after it.\n\nSave this post for a quiet afternoon. Printable link is coming to the bio this week.",
+      "hashtags": "#freeprintable #coloringpages #kidsactivities #preschool #toddleractivities #kidsbooks #screenfree",
+      "id": "instagram-2026-12-21-2"
+    },
+    {
+      "platform": "tiktok",
+      "date": "2026-12-22",
+      "time": "20:00",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/clip-01-flip-through.mp4",
+      "caption": "Every page of Qamar the Moon Cat - a read-aloud story your kid can color. 10 story pages, then 62 coloring pages. Ages 4-7.",
+      "hashtags": "#kidsbooks #coloringbook #kidsactivities #toddleractivities #momsoftiktok #childrensbooks",
+      "id": "tiktok-2026-12-22-3"
+    },
+    {
+      "platform": "pinterest",
+      "date": "2026-12-23",
+      "time": "20:00",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/pin-02-story-and-coloring.jpg",
+      "title": "A Bedtime Story Your Child Can Color",
+      "caption": "One book, two jobs: a short bedtime story to read aloud, then the same cat to color on 62 big, simple pages. Ages 4-7. Quiet, screen-free time that does not need a screen or a subscription.",
+      "hashtags": "#bedtimestories #kidsbooks #coloringbook #preschool #kidsactivities #readaloud",
+      "id": "pinterest-2026-12-23-4"
+    },
+    {
+      "platform": "instagram",
+      "date": "2026-12-24",
+      "time": "19:30",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/clip-02-coloring-timelapse.mp4",
+      "caption": "Coloring Qamar. This is the kind of page that keeps a kid busy while you cook dinner.\n\nFrom the free printable page - link in bio soon.",
+      "hashtags": "#coloring #coloringbook #kidsactivities #satisfying #toddleractivities #screenfree",
+      "id": "instagram-2026-12-24-5"
+    },
+    {
+      "platform": "pinterest",
+      "date": "2026-12-26",
+      "time": "09:00",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/pin-03-screen-free.jpg",
+      "title": "Screen-Free Quiet Time for Kids 4-7",
+      "caption": "The after-nap window when everyone needs a calm activity: one printed page and a box of crayons. Big bold pictures, no tiny details, no frustration. Free printable page from Qamar the Moon Cat.",
+      "hashtags": "#screenfreeactivities #kidsactivities #coloringpages #preschool #toddleractivities #quiettime",
+      "id": "pinterest-2026-12-26-6"
+    },
+    {
+      "platform": "instagram",
+      "date": "2026-12-27",
+      "time": "20:00",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/ig-04-meet-qamar.jpg",
+      "caption": "Meet Qamar. She is a small white cat with a little crescent moon on her forehead, and every night she sits on the roof and asks the moon to come closer.\n\nThat is the whole story - short enough for bedtime, and every page can be colored.\n\nAges 4-7. Free printable page in bio soon.",
+      "hashtags": "#kidsbooks #bedtimestory #coloringbook #readaloud #kidsactivities #childrensbooks",
+      "id": "instagram-2026-12-27-7"
+    },
+    {
+      "platform": "tiktok",
+      "date": "2026-12-27",
+      "time": "20:30",
+      "status": "pending",
+      "link": null,
+      "asset": "social/assets/clip-02-coloring-timelapse.mp4",
+      "caption": "Coloring Qamar from our free printable page. Ages 4-7, big bold lines.",
+      "hashtags": "#coloring #kidsactivities #toddleractivities #satisfying #kidsbooks",
+      "id": "tiktok-2026-12-27-8"
+    }
+  ],
+  "updated": "2026-12-20T19:19:55.303Z"
+}
