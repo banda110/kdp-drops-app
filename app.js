@@ -285,8 +285,8 @@
   function platformStats(id) {
     var posts = ((data.feed && data.feed.posts) || []).filter(function (p) { return p.platform === id; });
     var pub = posts.filter(function (p) { return p.status === 'published' && p.link; }).length;
-    var wait = posts.length - pub;
-    return { posts: posts, pub: pub, wait: wait };
+    var held = posts.filter(function (p) { return p.status === 'held'; }).length;
+    return { posts: posts, pub: pub, held: held, wait: posts.length - pub - held };
   }
 
   function platformRow(p) {
@@ -297,7 +297,9 @@
     row.appendChild(el('span', 'qicon', p.icon));
     var txt = el('div', 'head-txt');
     txt.appendChild(el('div', 'head-title', p.label + (acc && acc.handle ? ' · ' + acc.handle : '')));
-    var sub = s.posts.length ? (s.pub + ' منشور · ' + s.wait + ' مستني') : 'لسه مفيش بوستات';
+    var sub = s.posts.length
+      ? (s.pub + ' منشور · ' + s.wait + ' مستني' + (s.held ? ' · ' + s.held + ' موقوف' : ''))
+      : 'لسه مفيش بوستات';
     txt.appendChild(el('div', 'head-sub', sub));
     row.appendChild(txt);
     row.appendChild(el('span', 'chev', '‹'));
@@ -413,9 +415,11 @@
 
   function postCard(post) {
     var published = post.status === 'published' && !!post.link;
+    var held = post.status === 'held';
     var card = el('div', 'post');
     var top = el('div', 'post-top');
-    top.appendChild(el('span', 'pill ' + (published ? 'ok' : 'wait'), published ? 'منشور' : 'مستني الموافقة'));
+    top.appendChild(el('span', 'pill ' + (published ? 'ok' : held ? 'bad' : 'wait'),
+      published ? 'منشور' : held ? 'موقوف' : 'مستني الموافقة'));
     top.appendChild(el('span', 'file-meta', dateText(post.date) + (post.time ? ' · ' + post.time : '')));
     card.appendChild(top);
     if (post.caption) {
@@ -443,6 +447,8 @@
       a.rel = 'noopener';
       a.textContent = 'افتح البوست';
       card.appendChild(a);
+    } else if (held) {
+      if (post.hold_reason) card.appendChild(el('div', 'post-hold', post.hold_reason));
     } else {
       var approve = el('button', 'btn small', 'موافقة');
       approve.type = 'button';
