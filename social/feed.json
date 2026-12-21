@@ -79,12 +79,13 @@
       "platform": "instagram",
       "date": "2026-12-24",
       "time": "19:30",
-      "status": "pending",
+      "status": "held",
       "link": null,
       "asset": "assets/clip-02-coloring-timelapse.mp4",
       "caption": "Coloring Qamar. This is the kind of page that keeps a kid busy while you cook dinner.\n\nFrom the free printable page - link in bio soon.",
       "hashtags": "#coloring #coloringbook #kidsactivities #satisfying #toddleractivities #screenfree",
-      "caption_final": "Coloring Qamar. This is the kind of page that keeps a kid busy while you cook dinner.\n\nFree printable here: https://banda110.github.io/kdp-drops-app/free/qamar-free-coloring-page.pdf\n\n#coloring #coloringbook #kidsactivities #satisfying #toddleractivities #screenfree"
+      "caption_final": "Coloring Qamar. This is the kind of page that keeps a kid busy while you cook dinner.\n\nFree printable here: https://banda110.github.io/kdp-drops-app/free/qamar-free-coloring-page.pdf\n\n#coloring #coloringbook #kidsactivities #satisfying #toddleractivities #screenfree",
+      "hold_reason": "Instagram account gated at /accounts/suspended/ (confirm you are human) - awaiting owner verification"
     },
     {
       "id": "2026-12-26-pinterest-screen-free",
@@ -104,12 +105,13 @@
       "platform": "instagram",
       "date": "2026-12-27",
       "time": "20:00",
-      "status": "pending",
+      "status": "held",
       "link": null,
       "asset": "assets/ig-04-meet-qamar.jpg",
       "caption": "Meet Qamar. She is a small white cat with a little crescent moon on her forehead, and every night she sits on the roof and asks the moon to come closer.\n\nThat is the whole story - short enough for bedtime, and every page can be colored.\n\nAges 4-7. Free printable page in bio soon.",
       "hashtags": "#kidsbooks #bedtimestory #coloringbook #readaloud #kidsactivities #childrensbooks",
-      "caption_final": "Meet Qamar. She is a small white cat with a little crescent moon on her forehead, and every night she sits on the roof and asks the moon to come closer.\n\nThat is the whole story - short enough for bedtime, and every page can be colored.\n\nAges 4-7. Free printable here: https://banda110.github.io/kdp-drops-app/free/qamar-free-coloring-page.pdf\n\n#kidsbooks #bedtimestory #coloringbook #readaloud #kidsactivities #childrensbooks"
+      "caption_final": "Meet Qamar. She is a small white cat with a little crescent moon on her forehead, and every night she sits on the roof and asks the moon to come closer.\n\nThat is the whole story - short enough for bedtime, and every page can be colored.\n\nAges 4-7. Free printable here: https://banda110.github.io/kdp-drops-app/free/qamar-free-coloring-page.pdf\n\n#kidsbooks #bedtimestory #coloringbook #readaloud #kidsactivities #childrensbooks",
+      "hold_reason": "Instagram account gated at /accounts/suspended/ (confirm you are human) - awaiting owner verification"
     },
     {
       "id": "2026-12-27-tiktok-coloring-timelapse",
@@ -124,7 +126,7 @@
       "caption_final": "Coloring Qamar from our free printable page. Ages 4-7, big bold lines.\n\n#coloring #kidsactivities #toddleractivities #satisfying #kidsbooks"
     }
   ],
-  "updated": "2026-12-21T15:41:38Z",
+  "updated": "2026-12-21T18:56:21Z",
   "lead_magnet_url": "https://banda110.github.io/kdp-drops-app/free/qamar-free-coloring-page.pdf",
-  "generated_at": "2026-12-21T15:41:38Z"
+  "generated_at": "2026-12-21T18:56:21Z"
 }
