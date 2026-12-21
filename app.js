@@ -352,8 +352,16 @@
     return p ? p.label : id;
   }
 
+  function shortTitle(post) {
+    var t = (post.title || '').trim();
+    if (!t) t = (post.caption || '').split('\n')[0].split('. ')[0];
+    t = t.replace(/\s+/g, ' ').trim();
+    if (t.length > 45) t = t.slice(0, 45).replace(/\s+\S*$/, '');
+    return t;
+  }
+
   function approvalText(post) {
-    var title = post.title || (post.caption || '').split('\n')[0].slice(0, 60);
+    var title = shortTitle(post);
     return 'موافق على نشر: ' + platformLabel(post.platform) + ' — ' + title + ' — ' + dateText(post.date) + ' — ' + (post.id || '');
   }
 
