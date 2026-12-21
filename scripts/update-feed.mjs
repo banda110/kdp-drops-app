@@ -23,38 +23,17 @@ let feed;
 try { feed = JSON.parse(fs.readFileSync(path.resolve(src), 'utf8')); }
 catch (e) { console.error('✖ feed is not valid JSON: ' + e.message); process.exit(1); }
 
-if (!Array.isArray(feed.posts)) feed.posts = [];
+if (!Array.isArray(feed.posts)) throw new Error('posts must be a list');
 
-// accept the social agent's shape: accounts as a list, date+time in one field, bare asset filenames
-if (Array.isArray(feed.accounts)) {
-  const byPlatform = {};
-  feed.accounts.forEach(a => {
-    byPlatform[a.platform] = { handle: a.handle || null, profile: a.profile_url || null };
-  });
-  feed.accounts = byPlatform;
-}
-if (!feed.accounts || typeof feed.accounts !== 'object') feed.accounts = {};
-
-feed.posts.forEach(p => {
-  if (p.date && /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}/.test(p.date)) {
-    const bits = p.date.split(' ');
-    p.date = bits[0];
-    if (!p.time) p.time = bits[1];
-  }
-  if (p.asset && !/^social\//.test(p.asset) && !/^https?:/.test(p.asset)) {
-    p.asset = 'social/assets/' + p.asset.replace(/^.*\//, '');
-  }
-});
-
+// validate only: the file is written back exactly as given, because the app and
+// the APK both read this shape (accounts as a list, asset paths under assets/)
 feed.posts.forEach((p, i) => {
-  if (!PLATFORMS.includes(p.platform)) throw new Error('post ' + i + ': platform must be one of ' + PLATFORMS.join(', '));
+  if (!p.platform) throw new Error('post ' + i + ': platform is required');
   if (!p.date || !/^\d{4}-\d{2}-\d{2}$/.test(p.date)) throw new Error('post ' + i + ': date must be YYYY-MM-DD');
-  if (!STATUSES.includes(p.status)) p.status = 'pending';
+  if (!['published', 'pending'].includes(p.status)) p.status = 'pending';
   if (p.status === 'published' && !p.link) p.status = 'pending';
-  if (!p.id) p.id = p.platform + '-' + p.date + '-' + (i + 1);
 });
 
-feed.updated = new Date().toISOString();
 fs.writeFileSync(TARGET, JSON.stringify(feed, null, 2) + '\n');
 const pub = feed.posts.filter(p => p.status === 'published').length;
 console.log('· feed written: ' + feed.posts.length + ' posts (' + pub + ' published, ' + (feed.posts.length - pub) + ' waiting)');

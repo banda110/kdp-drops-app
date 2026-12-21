@@ -92,4 +92,5 @@ h3.sec{font-size:.85rem;color:var(--muted);font-weight:800;margin:1rem 0 .5rem;l
 .post{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:.9rem 1rem;margin:.7rem 0}
 .post-top{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem;flex-wrap:wrap}
 .post-cap{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem;margin-bottom:.6rem}
+.post-tags{font-size:.85rem;color:var(--muted);margin:0 0 .5rem;overflow-wrap:anywhere;direction:ltr;text-align:left}
 .post-img{width:100%;border-radius:12px;margin:.4rem 0;display:block}

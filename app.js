@@ -352,6 +352,10 @@
       card.appendChild(cap);
       card.appendChild(copyButton(post.caption, 'انسخ الكابشن'));
     }
+    if (post.hashtags) {
+      card.appendChild(el('div', 'post-tags', post.hashtags));
+      card.appendChild(copyButton(post.hashtags, 'انسخ الهاشتاجات'));
+    }
     if (post.asset && /\.(jpe?g|png|webp|gif)$/i.test(post.asset)) {
       var img = el('img', 'post-img');
       img.src = post.asset;
@@ -424,6 +428,21 @@
     window.scrollTo(0, 0);
   }
 
+  function normalizeFeed(feed) {
+    if (!feed) return feed;
+    if (Array.isArray(feed.accounts)) {
+      var by = {};
+      feed.accounts.forEach(function (a) {
+        by[a.platform] = { handle: a.handle || null, profile: a.profile_url || null };
+      });
+      feed.accounts = by;
+    }
+    (feed.posts || []).forEach(function (p) {
+      if (p.asset && !/^social\//.test(p.asset) && !/^https?:/.test(p.asset)) p.asset = 'social/' + p.asset;
+    });
+    return feed;
+  }
+
   function boot() {
     document.getElementById('todayLabel').textContent = dateFmt.format(TODAY);
     var dropsReq = fetch('drops/index.json', { cache: 'no-cache' })
@@ -432,7 +451,7 @@
       .catch(function () { data.dropsError = true; });
     var feedReq = fetch('social/feed.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) { data.feed = j; })
+      .then(function (j) { data.feed = normalizeFeed(j); })
       .catch(function () { data.feedError = true; });
 
     Promise.all([dropsReq, feedReq]).then(render);
