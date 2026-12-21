@@ -286,7 +286,10 @@
     var posts = ((data.feed && data.feed.posts) || []).filter(function (p) { return p.platform === id; });
     var pub = posts.filter(function (p) { return p.status === 'published' && p.link; }).length;
     var held = posts.filter(function (p) { return p.status === 'held'; }).length;
-    return { posts: posts, pub: pub, held: held, wait: posts.length - pub - held };
+    var approved = posts.filter(function (p) {
+      return p.status !== 'held' && !(p.status === 'published' && p.link) && !!p.approved_at;
+    }).length;
+    return { posts: posts, pub: pub, held: held, approved: approved, wait: posts.length - pub - held - approved };
   }
 
   function platformRow(p) {
@@ -298,7 +301,7 @@
     var txt = el('div', 'head-txt');
     txt.appendChild(el('div', 'head-title', p.label + (acc && acc.handle ? ' · ' + acc.handle : '')));
     var sub = s.posts.length
-      ? (s.pub + ' منشور · ' + s.wait + ' مستني' + (s.held ? ' · ' + s.held + ' موقوف' : ''))
+      ? (s.pub + ' منشور · ' + s.wait + ' مستني' + (s.approved ? ' · ' + s.approved + ' متوافق عليه' : '') + (s.held ? ' · ' + s.held + ' موقوف' : ''))
       : 'لسه مفيش بوستات';
     txt.appendChild(el('div', 'head-sub', sub));
     row.appendChild(txt);
@@ -416,10 +419,11 @@
   function postCard(post) {
     var published = post.status === 'published' && !!post.link;
     var held = post.status === 'held';
+    var approved = !published && !held && !!post.approved_at;
     var card = el('div', 'post');
     var top = el('div', 'post-top');
-    top.appendChild(el('span', 'pill ' + (published ? 'ok' : held ? 'bad' : 'wait'),
-      published ? 'منشور' : held ? 'موقوف' : 'مستني الموافقة'));
+    top.appendChild(el('span', 'pill ' + (published ? 'ok' : held ? 'bad' : approved ? 'done' : 'wait'),
+      published ? 'منشور' : held ? 'موقوف' : approved ? 'تمت الموافقة' : 'مستني الموافقة'));
     top.appendChild(el('span', 'file-meta', dateText(post.date) + (post.time ? ' · ' + post.time : '')));
     card.appendChild(top);
     if (post.caption) {
@@ -449,6 +453,8 @@
       card.appendChild(a);
     } else if (held) {
       if (post.hold_reason) card.appendChild(el('div', 'post-hold', post.hold_reason));
+    } else if (approved) {
+      if (post.note) card.appendChild(el('div', 'file-meta', post.note));
     } else {
       var approve = el('button', 'btn small', 'موافقة');
       approve.type = 'button';

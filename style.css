@@ -39,6 +39,7 @@ body{
 .pill.ok{background:var(--green-soft);color:#075c3e}
 .pill.wait{background:var(--amber-soft);color:#7a4d00}
 .pill.bad{background:#fdeaea;color:#8a1f1f}
+.pill.done{background:#e8f0fb;color:#1f4f8a}
 .post-hold{background:#fdf3f3;border:1px solid #f3d3d3;color:#8a1f1f;border-radius:12px;padding:.55rem .7rem;font-size:.85rem;margin-top:.2rem;direction:ltr;text-align:left}
 .chev{color:var(--muted);font-size:.9rem}
 .card-body{padding:0 1rem 1rem;border-top:1px solid var(--line)}
