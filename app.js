@@ -256,6 +256,13 @@
     kdp.appendChild(el('span', 'qlabel', 'حساب أمازون KDP'));
     box.appendChild(kdp);
 
+    var chat = el('a', 'qbtn chat');
+    chat.href = 'https://app.instinct.com/';
+    chat.target = '_blank';
+    chat.rel = 'noopener';
+    chat.appendChild(el('span', 'qicon', '💬'));
+    chat.appendChild(el('span', 'qlabel', 'افتح شات إنستنكت'));
+
     PLATFORMS.forEach(function (p) {
       var acc = (data.feed && data.feed.accounts && data.feed.accounts[p.id]) || null;
       var a = el('a', 'qbtn');
@@ -271,6 +278,7 @@
       a.appendChild(el('span', 'qlabel', p.label));
       box.appendChild(a);
     });
+    box.appendChild(chat);
     return box;
   }
 
@@ -339,6 +347,60 @@
     }
   }
 
+  function platformLabel(id) {
+    var p = PLATFORMS.filter(function (x) { return x.id === id; })[0];
+    return p ? p.label : id;
+  }
+
+  function approvalText(post) {
+    var title = post.title || (post.caption || '').split('\n')[0].slice(0, 60);
+    return 'موافق على نشر: ' + platformLabel(post.platform) + ' — ' + title + ' — ' + dateText(post.date) + ' — ' + (post.id || '');
+  }
+
+  function openApprove(post) {
+    var text = approvalText(post);
+    copyText(text).then(function (ok) { if (ok) toast('سطر الموافقة اتنسخ'); });
+
+    var old = document.getElementById('approveSheet');
+    if (old) old.remove();
+
+    var wrap = el('div', 'sheet');
+    wrap.id = 'approveSheet';
+    var box = el('div', 'sheet-box');
+    box.appendChild(el('div', 'sheet-title', 'سطر الموافقة'));
+    box.appendChild(el('div', 'sheet-text', text));
+
+    var row = el('div', 'sheet-row');
+
+    var share = el('button', 'btn', 'شارك');
+    share.type = 'button';
+    share.addEventListener('click', function () {
+      if (navigator.share) {
+        navigator.share({ text: text }).catch(function () {});
+      } else {
+        copyText(text).then(function (ok) { toast(ok ? 'اتنسخ. الصقه في شات إنستنكت' : 'ما قدرتش أنسخ'); });
+      }
+    });
+    row.appendChild(share);
+
+    var again = el('button', 'btn ghost', 'نسخ تاني');
+    again.type = 'button';
+    again.addEventListener('click', function () {
+      copyText(text).then(function (ok) { toast(ok ? 'اتنسخ' : 'ما قدرش'); });
+    });
+    row.appendChild(again);
+
+    var close = el('button', 'btn ghost', 'إلغاء');
+    close.type = 'button';
+    close.addEventListener('click', function () { wrap.remove(); });
+    row.appendChild(close);
+
+    box.appendChild(row);
+    wrap.appendChild(box);
+    wrap.addEventListener('click', function (ev) { if (ev.target === wrap) wrap.remove(); });
+    document.body.appendChild(wrap);
+  }
+
   function postCard(post) {
     var published = post.status === 'published' && !!post.link;
     var card = el('div', 'post');
@@ -371,8 +433,12 @@
       a.rel = 'noopener';
       a.textContent = 'افتح البوست';
       card.appendChild(a);
-    } else if (post.note) {
-      card.appendChild(el('div', 'file-meta', post.note));
+    } else {
+      var approve = el('button', 'btn small', 'موافقة');
+      approve.type = 'button';
+      approve.addEventListener('click', function () { openApprove(post); });
+      card.appendChild(approve);
+      if (post.note) card.appendChild(el('div', 'file-meta', post.note));
     }
     return card;
   }

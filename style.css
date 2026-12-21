@@ -94,3 +94,11 @@ h3.sec{font-size:.85rem;color:var(--muted);font-weight:800;margin:1rem 0 .5rem;l
 .post-cap{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem;margin-bottom:.6rem}
 .post-tags{font-size:.85rem;color:var(--muted);margin:0 0 .5rem;overflow-wrap:anywhere;direction:ltr;text-align:left}
 .post-img{width:100%;border-radius:12px;margin:.4rem 0;display:block}
+
+.qbtn.chat{grid-column:1/-1;flex-direction:row;min-height:52px;font-size:.95rem;gap:.5rem}
+.sheet{position:fixed;inset:0;background:rgba(10,20,15,.45);display:flex;align-items:flex-end;justify-content:center;z-index:30}
+.sheet-box{background:#fff;width:100%;max-width:720px;border-radius:18px 18px 0 0;padding:1rem 1rem 1.4rem;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.sheet-title{font-weight:800;font-size:.85rem;color:var(--muted);margin-bottom:.4rem}
+.sheet-text{background:#fafbfa;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;font-size:.95rem;margin-bottom:.8rem;overflow-wrap:anywhere}
+.sheet-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.sheet-row .btn{flex:1 1 auto}
