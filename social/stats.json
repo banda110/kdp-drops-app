@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T06:46:00Z",
+  "updated": "2026-12-21T06:50:00Z",
   "platforms": {
     "instagram": {
       "followers": 0,
-      "views": null,
+      "views": 0,
       "likes": null,
-      "comments_note": "الحساب شخصي وما فيه ولا بوست، فما في أرقام مشاهدة أو تفاعل تنقرأ.",
+      "comments_note": "الحساب صار Creator، وأرقام الانسايتس تنقرأ من الديسكتوب، بس لسا ما في ولا بوست فالمشاهدات صفر وما في تعليقات.",
       "history": [
         {
           "date": "2026-12-20",
@@ -16,7 +16,7 @@
         {
           "date": "2026-12-21",
           "followers": 0,
-          "views": null,
+          "views": 0,
           "likes": null
         }
       ]
