@@ -376,7 +376,9 @@
     wrap.id = 'approveSheet';
     var box = el('div', 'sheet-box');
     box.appendChild(el('div', 'sheet-title', 'سطر الموافقة'));
-    box.appendChild(el('div', 'sheet-text', text));
+    var cut = text.lastIndexOf(' — ');
+    box.appendChild(el('div', 'sheet-text', cut > 0 ? text.slice(0, cut) : text));
+    if (cut > 0) box.appendChild(el('div', 'sheet-id', text.slice(cut + 3)));
 
     var row = el('div', 'sheet-row');
 

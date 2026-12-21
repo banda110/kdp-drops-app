@@ -102,3 +102,4 @@ h3.sec{font-size:.85rem;color:var(--muted);font-weight:800;margin:1rem 0 .5rem;l
 .sheet-text{background:#fafbfa;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;font-size:.95rem;margin-bottom:.8rem;overflow-wrap:anywhere}
 .sheet-row{display:flex;gap:.5rem;flex-wrap:wrap}
 .sheet-row .btn{flex:1 1 auto}
+.sheet-id{direction:ltr;text-align:left;font-size:.8rem;color:var(--muted);margin:-.5rem 0 .8rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
