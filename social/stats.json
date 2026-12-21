@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T15:41:38Z",
+  "updated": "2026-12-21T15:49:49Z",
   "platforms": {
     "instagram": {
       "followers": 1,
-      "views": 7,
+      "views": 8,
       "likes": 1,
-      "comments_note": "البوست فيه 7 مشاهدات ولايك واحد، وما في ولا تعليق لسا.",
+      "comments_note": "منشور واحد: 8 مشاهدات، 1 إعجاب، 0 تعليق.",
       "history": [
         {
           "date": "2026-12-20",
@@ -16,16 +16,16 @@
         {
           "date": "2026-12-21",
           "followers": 1,
-          "views": 7,
+          "views": 8,
           "likes": 1
         }
       ]
     },
     "pinterest": {
       "followers": 0,
-      "views": null,
+      "views": 2,
       "likes": null,
-      "comments_note": "بينترست: 0 متابعين، وصفحة التحليلات ما بتفتح من الجلسة عندي فما في أرقام مشاهدة أو حفظ.",
+      "comments_note": "البروفايل يعرض ظهورين و0 حفظ و0 نقرات؛ التعليقات غير متحققة اليوم.",
       "history": [
         {
           "date": "2026-12-20",
@@ -36,7 +36,7 @@
         {
           "date": "2026-12-21",
           "followers": 0,
-          "views": null,
+          "views": 2,
           "likes": null
         }
       ]
@@ -52,7 +52,7 @@
   "posts": [
     {
       "id": "2026-12-21-pinterest-free-printable",
-      "views": null,
+      "views": 2,
       "likes": null,
       "comments": null,
       "link": "https://www.pinterest.com/pin/243194448626895793/",
@@ -60,7 +60,7 @@
     },
     {
       "id": "2026-12-21-instagram-free-printable",
-      "views": 7,
+      "views": 8,
       "likes": 1,
       "comments": 0,
       "link": "https://www.instagram.com/qamarkidsbooks/p/DhNIxphSq2w/",
@@ -115,5 +115,5 @@
       "comments_list": []
     }
   ],
-  "generated_at": "2026-12-21T15:41:38Z"
+  "generated_at": "2026-12-21T15:49:49Z"
 }
