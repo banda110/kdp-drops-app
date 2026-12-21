@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T09:28:00Z",
+  "updated": "2026-12-21T15:41:38Z",
   "platforms": {
     "instagram": {
-      "followers": 0,
-      "views": 0,
-      "likes": null,
-      "comments_note": "الحساب صار Creator، وأرقام الانسايتس تنقرأ من الديسكتوب، بس لسا ما في ولا بوست فالمشاهدات صفر وما في تعليقات.",
+      "followers": 1,
+      "views": 7,
+      "likes": 1,
+      "comments_note": "البوست فيه 7 مشاهدات ولايك واحد، وما في ولا تعليق لسا.",
       "history": [
         {
           "date": "2026-12-20",
@@ -15,9 +15,9 @@
         },
         {
           "date": "2026-12-21",
-          "followers": 0,
-          "views": 0,
-          "likes": null
+          "followers": 1,
+          "views": 7,
+          "likes": 1
         }
       ]
     },
@@ -25,7 +25,7 @@
       "followers": 0,
       "views": null,
       "likes": null,
-      "comments_note": "ما في ولا بين على الحساب، وصفحة التحليلات كلها شُرَط (-) يعني ما في بيانات.",
+      "comments_note": "بينترست: 0 متابعين، وصفحة التحليلات ما بتفتح من الجلسة عندي فما في أرقام مشاهدة أو حفظ.",
       "history": [
         {
           "date": "2026-12-20",
@@ -60,9 +60,9 @@
     },
     {
       "id": "2026-12-21-instagram-free-printable",
-      "views": null,
-      "likes": null,
-      "comments": null,
+      "views": 7,
+      "likes": 1,
+      "comments": 0,
       "link": "https://www.instagram.com/qamarkidsbooks/p/DhNIxphSq2w/",
       "comments_list": []
     },
@@ -114,5 +114,6 @@
       "link": null,
       "comments_list": []
     }
-  ]
+  ],
+  "generated_at": "2026-12-21T15:41:38Z"
 }
