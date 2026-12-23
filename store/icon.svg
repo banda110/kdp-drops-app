@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ماركت بيتي">
+  <rect width="512" height="512" rx="112" fill="#14532D"/>
+  <path d="M164 200h184l-19 178a30 30 0 0 1-30 27H213a30 30 0 0 1-30-27z" fill="#FBF8F0"/>
+  <path d="M210 200v-24a46 46 0 0 1 92 0v24" fill="none" stroke="#FBF8F0" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="256" cy="292" r="15" fill="#C9A227"/>
+</svg>
